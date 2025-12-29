@@ -1,0 +1,16 @@
+/* import must be first */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Space+Grotesk:wght@400;600&display=swap');
+
+:root{
+  --bg:#030305;
+  --text:#f8f8f8;
+  --muted:#a5a5a8;
+  --neon:#ffd84d;
+  --glass:rgba(12,12,13,0.6);
+  --radius:14px;
+  --font-ui:"Outfit",system-ui,sans-serif;
+  --font-title:"Space Grotesk",sans-serif;
+}
+
+*{box-sizing:border-box}
+body{ margin:0; font-family:var(--font-ui); background:var(--bg); color:var(--text);}
